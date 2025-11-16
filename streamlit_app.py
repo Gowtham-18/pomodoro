@@ -497,3 +497,4 @@ st.components.v1.html(html, height=720)
 st.markdown("---")
 st.markdown("Tips: Use the Start/Pause/Reset buttons in the timer. When a period finishes the characters meet in the middle and hearts appear; press Reset to start again.")
 
+
